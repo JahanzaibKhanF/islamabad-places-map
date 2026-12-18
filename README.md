@@ -36,6 +36,8 @@ docker compose up --build
 
 Then open http://localhost:8080. The API is also on http://localhost:3000.
 
+If PostgreSQL already runs on your machine and port 5432 is taken, start with `DB_PORT=5433 docker compose up --build`. Port 3000 works the same way with `API_PORT`.
+
 Compose starts four services in order: `db` (PostGIS), `db-setup` (creates the schema and loads the
 seed data once), `api`, and `web` (nginx serving the built app and forwarding `/api` to the API).
 
