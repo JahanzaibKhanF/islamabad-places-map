@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Faisal Mosque",
+        "category": "landmark",
+        "description": "National mosque at the foot of the Margalla Hills."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0372,
+          33.7296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pakistan Monument",
+        "category": "landmark",
+        "description": "National monument on the Shakarparian hills."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0689,
+          33.6932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Daman-e-Koh",
+        "category": "park",
+        "description": "Viewpoint in the Margalla Hills overlooking the city."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0573,
+          33.7381
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "F-9 Park",
+        "category": "park",
+        "description": "One of the largest parks in the city."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0245,
+          33.7003
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lake View Park",
+        "category": "park",
+        "description": "Lakeside park next to Rawal Lake."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1302,
+          33.7168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shakarparian Park",
+        "category": "park",
+        "description": "Hilltop park with gardens and city views."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0755,
+          33.6885
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jinnah Super Market",
+        "category": "market",
+        "description": "F-7 Markaz shopping area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0575,
+          33.721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kohsar Market",
+        "category": "market",
+        "description": "Small market in F-6/3 known for cafes."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.079,
+          33.731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Super Market",
+        "category": "market",
+        "description": "F-6 Markaz shopping area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.077,
+          33.7254
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Centaurus Mall",
+        "category": "mall",
+        "description": "Shopping mall near the F-8 and G-8 junction."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.05,
+          33.7077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Safa Gold Mall",
+        "category": "mall",
+        "description": "Shopping mall in F-7 Markaz."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.059,
+          33.7225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "PIMS Hospital",
+        "category": "hospital",
+        "description": "Large public hospital in G-8."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.049,
+          33.7035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shifa International Hospital",
+        "category": "hospital",
+        "description": "Private hospital in H-8/4."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0665,
+          33.6775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Polyclinic Hospital",
+        "category": "hospital",
+        "description": "Public hospital in G-6."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.081,
+          33.714
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Quaid-i-Azam University",
+        "category": "university",
+        "description": "Public university near Bari Imam."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.138,
+          33.747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "NUST H-12 Campus",
+        "category": "university",
+        "description": "Main campus of NUST."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.9905,
+          33.643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "International Islamic University",
+        "category": "university",
+        "description": "Campus in H-10."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.023,
+          33.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Blue Area",
+        "category": "office",
+        "description": "Central business district along Jinnah Avenue."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.065,
+          33.712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Software Technology Park",
+        "category": "office",
+        "description": "IT offices in F-8 / G-8 area."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.056,
+          33.708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lok Virsa Museum",
+        "category": "landmark",
+        "description": "Museum of folk heritage at Shakarparian."
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0745,
+          33.6905
+        ]
+      }
+    }
+  ]
+}
