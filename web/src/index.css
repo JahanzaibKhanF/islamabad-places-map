@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@layer components {
+  .field {
+    @apply flex flex-col gap-1 text-sm text-slate-600;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    @apply rounded-md border border-slate-300 bg-white px-3 py-2 text-slate-900 focus:border-sky-500 focus:ring-2 focus:ring-sky-100 focus:outline-none;
+  }
+
+  .btn {
+    @apply rounded-md border border-slate-300 bg-white px-3 py-1.5 text-sm font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-50 aria-pressed:border-amber-500 aria-pressed:bg-amber-50 aria-pressed:text-amber-800;
+  }
+
+  .btn-primary {
+    @apply border-sky-600 bg-sky-600 text-white hover:bg-sky-700;
+  }
+
+  .link {
+    @apply text-sm font-medium text-sky-700 hover:text-sky-900;
+  }
+}
